@@ -28,11 +28,12 @@ user's side first. In financial systems, one wrong cent becomes a support ticket
 | 🔌 | **Banking integrations**: CNAB 240 payment files (Pix, TED, boleto) over SFTP, bank statement API with OAuth 2.0 + mTLS, bank reconciliation engine | requests · Paramiko · cryptography |
 | 🧾 | **Brazilian e-invoicing**: NFS-e issuing through an API with idempotent references and automatic fallback to the national standard, NF-e received from SEFAZ, boleto PDF with barcode | PyNFe · signxml · ReportLab · fpdf2 · python-barcode |
 | 📊 | **BI dashboards and data APIs**: reporting dashboards that replaced manual spreadsheet updates | pandas · FastAPI · SQL Server · Chart.js · Netlify |
-| ☁️ | **Deploy and quality**: 36% faster server boot, 21% shorter deploy pipeline, 84% test coverage, lint and dependency audit blocking CI | Docker · AWS ECS · CloudWatch · GitHub Actions · pytest · Ruff |
+| ☁️ | **Deploy and quality**: 36% faster server boot (27.8 s to 17.7 s), 42% faster CI tests (178 s to 103 s), about 3,100 automated tests, lint and dependency audit blocking CI | Docker · AWS ECS · CloudWatch · GitHub Actions · pytest · Ruff |
 
-## 📌 Public projects
+## 📌 Open source
 
 - **[hermes-alexa](https://github.com/pablo-afterlife/hermes-alexa)**: Alexa as a native channel for [Hermes Agent](https://github.com/NousResearch/hermes-agent). Talk to an AI agent through an Echo device without replacing Alexa. Python.
+- **[NousResearch/hermes-agent #174135](https://github.com/NousResearch/hermes-agent/pull/174135)**: performance fix for the gateway on Windows, with a regression test (open, under review).
 
 ## 🛠️ Tech stack
 
